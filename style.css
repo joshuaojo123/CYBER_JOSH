@@ -1,0 +1,28 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+
+.nav-h1{
+    color: white;
+    font-family:cursive;
+}
+
+.hero-h1{
+    font-family:cursive;
+}
+
+.hero-p{
+    color: white;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+.nav-link{
+    color: white;
+    transition: 1s;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
